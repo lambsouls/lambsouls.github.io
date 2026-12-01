@@ -7,3 +7,7 @@
 [Manifesto](https://lambsouls.github.io/manifesto/)
 
 [The Communist Manifesto](https://lambsouls.github.io/manifesto/communist-manifesto/)
+
+---
+
+记录踩过的坑：[lambsouls 的技术博客](https://blog.lambsouls.cn)
